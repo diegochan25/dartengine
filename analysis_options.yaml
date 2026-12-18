@@ -1,0 +1,14 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    avoid_relative_lib_imports: true
+    implementation_imports: true
+    depend_on_referenced_packages: true
+    prefer_final_locals: true

@@ -1,0 +1,14 @@
+name: dartengine_workspace
+publish_to: none 
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - apps/*
+  - backends/*
+  - packages/*
+  - tools/*
+
+dev_dependencies:
+  lints: ^6.1.0
